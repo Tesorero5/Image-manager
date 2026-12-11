@@ -1,0 +1,178 @@
+.image-modal__backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 50;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--space-gutter-md);
+  background-color: rgba(52, 52, 52, 0.45);
+}
+
+.image-modal {
+  width: 100%;
+  max-width: 720px;
+  max-height: 90vh;
+  display: flex;
+  flex-direction: column;
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-outline);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-ambient);
+  overflow: hidden;
+}
+
+.image-modal__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-gutter-md);
+  padding: var(--space-gutter-md) var(--space-gutter-lg);
+  border-bottom: 1px solid var(--color-outline);
+}
+
+.image-modal__title {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-family: var(--font-display);
+  font-size: var(--text-headline-md-size);
+  font-weight: var(--text-headline-md-weight);
+  line-height: var(--text-headline-md-line-height);
+  letter-spacing: var(--text-headline-md-letter-spacing);
+  color: var(--color-on-surface);
+}
+
+.image-modal__close {
+  flex-shrink: 0;
+  padding: var(--space-gutter-xs) var(--space-gutter-sm);
+  border: 1px solid var(--color-outline-strong);
+  border-radius: var(--radius-default);
+  background-color: var(--color-surface);
+  color: var(--color-on-surface);
+  font-family: var(--font-sans);
+  font-size: var(--text-label-md-size);
+  font-weight: var(--text-label-md-weight);
+  line-height: var(--text-label-md-line-height);
+  cursor: pointer;
+  transition: background-color 150ms ease-out;
+}
+
+.image-modal__close:hover {
+  background-color: var(--color-surface-muted);
+}
+
+.image-modal__content {
+  overflow-y: auto;
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+  gap: var(--space-gutter-lg);
+  padding: var(--space-gutter-lg);
+}
+
+.image-modal__preview {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--color-surface-muted);
+  border: 1px solid var(--color-outline);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  min-height: 220px;
+}
+
+.image-modal__img {
+  width: 100%;
+  max-height: 360px;
+  object-fit: contain;
+}
+
+.image-modal__details {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-gutter-md);
+}
+
+.image-modal__list {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-gutter-sm);
+}
+
+.image-modal__row {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-gutter-xs);
+  padding-bottom: var(--space-gutter-sm);
+  border-bottom: 1px solid var(--color-outline);
+}
+
+.image-modal__term {
+  font-family: var(--font-sans);
+  font-size: var(--text-label-md-size);
+  font-weight: var(--text-label-md-weight);
+  line-height: var(--text-label-md-line-height);
+  color: var(--color-on-surface-muted);
+}
+
+.image-modal__desc {
+  margin: 0;
+  font-family: var(--font-sans);
+  font-size: var(--text-body-md-size);
+  font-weight: var(--text-body-md-weight);
+  line-height: var(--text-body-md-line-height);
+  color: var(--color-on-surface);
+  word-break: break-word;
+}
+
+.image-modal__desc--mono {
+  font-family: var(--font-mono);
+  font-size: var(--text-mono-sm-size);
+  font-weight: var(--text-mono-sm-weight);
+  line-height: var(--text-mono-sm-line-height);
+  font-variant-numeric: tabular-nums;
+}
+
+.image-modal__copy {
+  align-self: flex-start;
+  padding: var(--space-gutter-sm) var(--space-gutter-md);
+  border: none;
+  border-radius: var(--radius-default);
+  background-color: var(--color-primary);
+  color: var(--color-on-primary);
+  font-family: var(--font-sans);
+  font-size: var(--text-label-lg-size);
+  font-weight: var(--text-label-lg-weight);
+  line-height: var(--text-label-lg-line-height);
+  cursor: pointer;
+  transition:
+    background-color 150ms ease-out,
+    color 150ms ease-out;
+}
+
+.image-modal__copy:hover {
+  background-color: var(--color-primary-hover);
+}
+
+.image-modal__copy--copied {
+  background-color: var(--color-secondary);
+  color: var(--color-on-secondary);
+}
+
+.image-modal__copy--copied:hover {
+  background-color: var(--color-secondary);
+}
+
+@media (max-width: 720px) {
+  .image-modal__header {
+    padding: var(--space-gutter-md);
+  }
+
+  .image-modal__content {
+    grid-template-columns: 1fr;
+    gap: var(--space-gutter-md);
+    padding: var(--space-gutter-md);
+  }
+}

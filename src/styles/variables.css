@@ -1,0 +1,100 @@
+:root {
+  /* Palette base */
+  --color-rojo-principal: #be4948;
+  --color-amarillo: #f5eea0;
+  --color-blanco: #ffffff;
+  --color-texto: #343434;
+  --color-fondo-general: #fffdf5;
+  --color-amarillo-claro: #fff9d8;
+
+  /* Semantic colors */
+  --color-primary: #be4948;
+  --color-on-primary: #ffffff;
+  --color-primary-hover: #a73838;
+  --color-primary-soft: #ffedeb;
+  --color-on-primary-soft: #862023;
+  --color-secondary: #f5eea0;
+  --color-on-secondary: #343434;
+  --color-highlight: #fff9d8;
+  --color-on-highlight: #343434;
+  --color-background: #fffdf5;
+  --color-on-background: #343434;
+  --color-surface: #ffffff;
+  --color-on-surface: #343434;
+  --color-surface-muted: #f3f0f0;
+  --color-on-surface-muted: #5f5e5e;
+  --color-outline: #e4e2e1;
+  --color-outline-strong: #c8c6c6;
+  --color-error: #be4948;
+  --color-on-error: #ffffff;
+
+  /* Font families */
+  --font-display: 'Alatsi', sans-serif;
+  --font-sans: 'Instrument Sans', system-ui, -apple-system, sans-serif;
+  --font-mono: 'Source Code Pro', ui-monospace, monospace;
+
+  /* Typography scale */
+  --text-headline-lg-size: 32px;
+  --text-headline-lg-weight: 400;
+  --text-headline-lg-line-height: 40px;
+  --text-headline-lg-letter-spacing: -0.25px;
+
+  --text-headline-md-size: 24px;
+  --text-headline-md-weight: 400;
+  --text-headline-md-line-height: 32px;
+  --text-headline-md-letter-spacing: -0.15px;
+
+  --text-title-lg-size: 18px;
+  --text-title-lg-weight: 600;
+  --text-title-lg-line-height: 26px;
+  --text-title-lg-letter-spacing: 0px;
+
+  --text-title-md-size: 16px;
+  --text-title-md-weight: 600;
+  --text-title-md-line-height: 24px;
+  --text-title-md-letter-spacing: 0px;
+
+  --text-body-md-size: 14px;
+  --text-body-md-weight: 400;
+  --text-body-md-line-height: 21px;
+  --text-body-md-letter-spacing: 0px;
+
+  --text-body-sm-size: 13px;
+  --text-body-sm-weight: 400;
+  --text-body-sm-line-height: 19px;
+  --text-body-sm-letter-spacing: 0px;
+
+  --text-label-lg-size: 14px;
+  --text-label-lg-weight: 600;
+  --text-label-lg-line-height: 20px;
+  --text-label-lg-letter-spacing: 0px;
+
+  --text-label-md-size: 12px;
+  --text-label-md-weight: 600;
+  --text-label-md-line-height: 16px;
+  --text-label-md-letter-spacing: 0.2px;
+
+  --text-mono-sm-size: 12px;
+  --text-mono-sm-weight: 500;
+  --text-mono-sm-line-height: 16px;
+  --text-mono-sm-letter-spacing: 0px;
+
+  /* Spacing */
+  --space-gutter-xs: 4px;
+  --space-gutter-sm: 8px;
+  --space-gutter-md: 16px;
+  --space-gutter-lg: 24px;
+  --space-gutter-xl: 32px;
+  --space-section: 40px;
+
+  /* Radii */
+  --radius-sm: 6px;
+  --radius-default: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-full: 9999px;
+
+  /* Shadows */
+  --shadow-none: none;
+  --shadow-ambient: 0 2px 8px rgba(52, 52, 52, 0.04);
+}

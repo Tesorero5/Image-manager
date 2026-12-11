@@ -1,0 +1,85 @@
+.confirm-modal__backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 60;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--space-gutter-md);
+  background-color: rgba(52, 52, 52, 0.45);
+}
+
+.confirm-modal {
+  width: 100%;
+  max-width: 440px;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-gutter-md);
+  padding: var(--space-gutter-lg);
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-outline);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-ambient);
+}
+
+.confirm-modal__title {
+  font-family: var(--font-display);
+  font-size: var(--text-headline-md-size);
+  font-weight: var(--text-headline-md-weight);
+  line-height: var(--text-headline-md-line-height);
+  letter-spacing: var(--text-headline-md-letter-spacing);
+  color: var(--color-on-surface);
+}
+
+.confirm-modal__description {
+  font-family: var(--font-sans);
+  font-size: var(--text-body-md-size);
+  font-weight: var(--text-body-md-weight);
+  line-height: var(--text-body-md-line-height);
+  color: var(--color-on-surface-muted);
+  word-break: break-word;
+}
+
+.confirm-modal__actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: var(--space-gutter-sm);
+}
+
+.confirm-modal__btn {
+  padding: var(--space-gutter-sm) var(--space-gutter-md);
+  border-radius: var(--radius-default);
+  font-family: var(--font-sans);
+  font-size: var(--text-label-lg-size);
+  font-weight: var(--text-label-lg-weight);
+  line-height: var(--text-label-lg-line-height);
+  cursor: pointer;
+  transition:
+    background-color 150ms ease-out,
+    border-color 150ms ease-out;
+}
+
+.confirm-modal__btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.confirm-modal__btn--cancel {
+  border: 1px solid var(--color-outline-strong);
+  background-color: var(--color-surface);
+  color: var(--color-on-surface);
+}
+
+.confirm-modal__btn--cancel:hover:not(:disabled) {
+  background-color: var(--color-surface-muted);
+}
+
+.confirm-modal__btn--confirm {
+  border: none;
+  background-color: var(--color-primary);
+  color: var(--color-on-primary);
+}
+
+.confirm-modal__btn--confirm:hover:not(:disabled) {
+  background-color: var(--color-primary-hover);
+}
